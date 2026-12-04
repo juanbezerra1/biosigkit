@@ -3,7 +3,7 @@
 **De gravações brutas de EMG / EEG / força a uma tabela de features organizada, uma acurácia honesta entre sujeitos e um banco SQL.**
 
 [![CI](https://github.com/juanbezerra1/biosigkit/actions/workflows/ci.yml/badge.svg)](https://github.com/juanbezerra1/biosigkit/actions/workflows/ci.yml)
-![Python 3.10-3.13](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)
+![Python 3.10-3.14](https://img.shields.io/badge/python-3.10%E2%80%933.14-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 *Read in English: [README.md](README.md)*
@@ -329,7 +329,7 @@ ruff check . && ruff format --check .
 mypy src
 ```
 
-O CI roda os testes no Python 3.10 a 3.13 (Linux) e nos Python 3.10 e 3.13 (Windows), lint e tipos, e constrói o
+O CI roda os testes no Python 3.10 a 3.14 (Linux) e nos Python 3.10, 3.13 e 3.14 (Windows), lint e tipos, e constrói o
 wheel e roda a demonstração em um ambiente limpo, no Linux e no Windows. A suíte também passa com as versões
 mais antigas suportadas das dependências.
 

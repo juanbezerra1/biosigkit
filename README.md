@@ -3,7 +3,7 @@
 **From raw EMG / EEG / force recordings to a tidy feature table, an honest cross-subject accuracy and a SQL database.**
 
 [![CI](https://github.com/juanbezerra1/biosigkit/actions/workflows/ci.yml/badge.svg)](https://github.com/juanbezerra1/biosigkit/actions/workflows/ci.yml)
-![Python 3.10-3.13](https://img.shields.io/badge/python-3.10%E2%80%933.13-blue)
+![Python 3.10-3.14](https://img.shields.io/badge/python-3.10%E2%80%933.14-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 *Leia em português: [README.pt-BR.md](README.pt-BR.md)*
@@ -328,7 +328,7 @@ ruff check . && ruff format --check .
 mypy src
 ```
 
-CI runs the tests on Python 3.10 to 3.13 (Linux) and on Python 3.10 and 3.13 (Windows), lint and types, and
+CI runs the tests on Python 3.10 to 3.14 (Linux) and on Python 3.10, 3.13 and 3.14 (Windows), lint and types, and
 builds the wheel and runs the demo from a clean environment on Linux and on Windows. The suite also passes
 with the oldest supported versions of the dependencies.
 
